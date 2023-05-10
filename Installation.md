@@ -5,7 +5,9 @@
 ![bild](https://github.com/Rectus/openxr-steamvr-passthrough/assets/4642151/1efb496c-e4bc-4f45-bb52-6a17ff4e670a)
 
 
-2. Extract the archive to a permanent location.
+2. Extract the archive to a permanent location. 
+
+Note: Do not place the extracted files in a temporary folder. The files need to remain in the same location for the layer to function.
 
 3. Run the passthrough-setup.exe file, and accept the UAC popup.
 

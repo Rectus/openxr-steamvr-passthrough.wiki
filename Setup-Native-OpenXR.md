@@ -17,7 +17,7 @@ Make sure to set the correct layer flag for whether the alpha has been premultip
 # Depth
 For depth blending to work, the application has to have the [`XR_KHR_composition_layer_depth`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_KHR_composition_layer_depth) OpenXR extension enabled, the depth rendered to OpenXR provided swapchain images, and the images submitted along with the color frames by adding a `XrCompositionLayerDepthInfoKHR` structure.
 
-Note that depth blending can not be enabled by the application, only by the API layer settings.
+To enable depth blending from the application side, use the `XR_VARJO_environment_depth_estimation` extension. The range of depth testing can be controlled using the `XR_VARJO_composition_layer_depth_test` extension, for example to only blend in the users hands.
 
 # Limitations
 * The API layer currently has to be installed by the end-user. It does not support the application-provided explicit API layers.

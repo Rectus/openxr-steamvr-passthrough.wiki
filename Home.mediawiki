@@ -5,6 +5,7 @@ Note: The wiki is still under construction.
 ==For users==
 * [[Installation]]
 * [[Usage]]
+* [[Webcam Setup]]
 * [[Application compatibility]]
 
 ==For application developers==

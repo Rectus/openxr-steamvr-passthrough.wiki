@@ -23,4 +23,3 @@ To enable depth blending from the application side, use the `XR_VARJO_environmen
 * The API layer currently has to be installed by the end-user. It does not support the application-provided explicit API layers.
 * It is not currently possible to adjust passthrough image properties, or setting the stereo projection mode.
 * Chroma key blending can not be set up by the application (except for internally blending based on application content).
-* Depth blending can not be enabled by the application.

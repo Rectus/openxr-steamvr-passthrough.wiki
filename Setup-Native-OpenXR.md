@@ -1,4 +1,4 @@
-The passthrough API layer supports application controlled passthrough blending using the environment blend modes available in the OpenXR specification. Both `XR_ENVIRONMENT_BLEND_MODE_ADDITIVE` and `XR_ENVIRONMENT_BLEND_MODE_ALPHA_BLEND` are supported. The passthrough can also be blended by application-submitted depth buffers, but this currently has to be manually toggled in the passthrough layer settings.
+The passthrough API layer supports application controlled passthrough blending using the environment blend modes available in the OpenXR specification. Both `XR_ENVIRONMENT_BLEND_MODE_ADDITIVE` and `XR_ENVIRONMENT_BLEND_MODE_ALPHA_BLEND` are supported. The passthrough can also be blended by application-submitted depth buffers, using the `XR_VARJO_environment_depth_estimation` extension.
 
 # Environment Blending
 1. Check the blend mode availability using [`xrEnumerateEnvironmentBlendModes`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEnumerateEnvironmentBlendModes). 

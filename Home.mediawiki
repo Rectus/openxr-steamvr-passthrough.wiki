@@ -3,13 +3,14 @@ Welcome to the openxr-steamvr-passthrough wiki!
 Note: The wiki is still under construction.
 
 ==For users==
+* [[Compatibility]]
 * [[Installation]]
 * [[Usage]]
 * [[Webcam Setup]]
-* [[Application compatibility]]
 
 ==For application developers==
 ===Setting up passthrough===
-* [[Setup Native OpenXR|Native OpenXR]]
+* [[Setup using the native OpenXR SDK|Native OpenXR]]
 * [[Setup Unreal Engine|Unreal Engine]]
 * [[Setup Unity|Unity]]
+* [[Setup Godot|Godot]]

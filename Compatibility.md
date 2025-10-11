@@ -23,11 +23,11 @@ The layer supports using webcams or other USB cameras, either mounted on the HMD
 
 A physical camera using the USB UVC profile is currently required. Manual calibration of all cameras required.
 ### Camera Types
-|                         | Support       | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
-| ----------------------: | :-----------: | :----: | :----------: | :-------: | :-------: | -------------------- | 
-| Mono Color Camera       | ✅            | ✅     | ✅           | ✅         | ❌        | |
-| Mono Color-Depth Camera | ⚠️            | ❌     | ✅           | ✅         | ❌        | Depth frames are not supported. |
-| Stereo Color Camera     | ✅            | ❌     | ✅           | ✅         | ✅        | Requires a camera that composites the stereo frame into a single image, either side-by-side, or above-and-below. |
+|                         | Support | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
+| ----------------------: | :-----: | :----: | :----------: | :-------: | :-------: | -------------------- | 
+| Mono Color Camera       | ✅      | ✅     | ✅           | ✅         | ❌        | |
+| Mono Color-Depth Camera | ⚠️      | ❌     | ✅           | ✅         | ❌        | Depth frames are not supported. |
+| Stereo Color Camera     | ✅      | ❌     | ✅           | ✅         | ✅        | Requires a camera that composites the stereo frame into a single image, either side-by-side, or above-and-below. |
 
 # Software
 
@@ -37,10 +37,33 @@ A physical camera using the USB UVC profile is currently required. Manual calibr
 No known applications currently have official support for passthrough using OpenXR environment blend modes.
 
 ### Other
-TODO
+
+|                      | Blend Modes | Alpha Submission | Depth Submission | Notes  |
+| -------------------: | :---------: | :--------------: | :--------------: | ------ | 
+| Blender              | ❌          | ⚠️               | ❌               | Supports XR_FB_passthrough | 
+| Open Brush           | ⚠️          | ⚠️               | ⚠️               | Uses priority blend mode. Incorrect alpha submission. Partial depth submission with incorrect depth range. | 
 
 ## Game Engines
-TODO
+
+|                 | Blend Modes | Varjo Extensions | Depth Submission | Inverted Alpha | Notes  |
+| --------------: | :---------: | :--------------: | :--------------: | :------------: | ------ | 
+| Godot 4         | ✅          | ❌               | ✅                | ❌             |  | 
+| Unity 6         | ✅          | ❔               | ✅                | ❌             | Varjo extensions available from Varjo, support with the SteamVR runtime not tested. | 
+| Unreal Engine 5 | ✅          | ✅               | ✅                | ✅             | Varjo extensions available from Varjo. Full support for blend modes and inverted alpha added in version 5.7. | 
 
 ## OpenXR Extensions
-TODO
+
+|                                         | Support | Notes                |
+| --------------------------------------: | :------:| -------------------- | 
+| XR_VARJO_environment_depth_estimation   | ✅      | |
+| XR_VARJO_composition_layer_depth_test   | ⚠️      | Only applied to first projection layer. |
+| XR_EXT_composition_layer_inverted_alpha | ⚠️      | Only applied to first projection layer. |
+| XR_ANDROID_passthrough_camera_state     | ❌      | |
+| XR_FB_composition_layer_depth_test      | ❌      | |
+| XR_FB_passthrough                       | ❌      | |
+| XR_FB_passthrough_keyboard_hands        | ❌      | |
+| XR_HTC_passthrough                      | ❌      | |
+| XR_META_environment_depth               | ❌      | |
+| XR_META_passthrough_color_lut           | ❌      | |
+| XR_META_passthrough_layer_resumed_event | ❌      | |
+| XR_META_passthrough_preferences         | ❌      | |

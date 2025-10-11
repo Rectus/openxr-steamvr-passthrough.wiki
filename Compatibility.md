@@ -38,10 +38,12 @@ No known applications currently have official support for passthrough using Open
 
 ### Other
 
-|                      | Blend Modes | Alpha Submission | Depth Submission | Notes  |
-| -------------------: | :---------: | :--------------: | :--------------: | ------ | 
-| Blender              | ❌          | ⚠️               | ❌               | Supports XR_FB_passthrough | 
-| Open Brush           | ⚠️          | ⚠️               | ⚠️               | Uses priority blend mode. Incorrect alpha submission. Partial depth submission with incorrect depth range. | 
+|                      | Version | Default Behavior | Blend Modes | Alpha Submission | Depth Submission | Notes  |
+| -------------------: | :-----: | :---------------:| :---------: | :--------------: | :--------------: | ------ | 
+| Beat Saber           | 1.34.2  | ❌               | ⚠️          | ⚠️               | ❌               | App enables preferred blend mode, but submits incorrect alpha. | 
+| Blender              | 4.3.0   | ✅               | ❌          | ⚠️               | ❌               | Supports XR_FB_passthrough. Submits with incorrect alpha flag enabled. | 
+| Open Brush           |         | ❌               | ⚠️          | ⚠️               | ⚠️               | App enables preferred blend mode, but submits incorrect alpha. Partial depth submission with incorrect depth range. | 
+| Sushi Ben            |         | ✅               | ⚠️          | ❌               | ✅               | App enables preferred blend mode, and submits with alpha disabled flag. | 
 
 ## Game Engines
 

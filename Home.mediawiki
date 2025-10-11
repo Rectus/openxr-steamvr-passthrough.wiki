@@ -10,7 +10,7 @@ Note: The wiki is still under construction.
 
 ==For application developers==
 ===Setting up passthrough===
-* [[Setup OpenXR|Using the native OpenXR SDK]]
+* [[Setup Native OpenXR|Using the native OpenXR SDK]]
 * [[Setup Unreal Engine|Unreal Engine]]
 * [[Setup Unity|Unity]]
 * [[Setup Godot|Godot]]

@@ -4,8 +4,8 @@
 
 |                | Camera Access | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
 | -----------:   | :-----------: | :----: | :----------: | :-------: | :-------: | -------------------- | 
-| Valve Index    | ✅            | ✅     | ✅           | ✅         | ✅        | |
-| HTC Vive       | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. Driver only provides correct pose data in 60 Hz mode. |
+| Valve Index    | ✅            | ✅     | ✅           | ✅<sup>[1](1)</sup>   | ✅<sup>[1](1)</sup>   | |
+| HTC Vive       | ✅<sup>[2](2)</sup>  | ❌     | ❔           | ❔        | ❔        | Untested, has SteamVR camera access. Driver only provides correct pose data in 60 Hz mode. |
 | HTC Vive Pro   | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. |
 | HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❌         | ❌        | 2D projection correctness not verified. SteamVR does not provide lens distortion parameters to enable custom modes. |
 | Standalone HTC headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
@@ -17,6 +17,10 @@
 | PlayStation VR2   | ❌         | ❌        | ❌           | ❌        | ❌      | No SteamVR camera access. Camera access on PC may be possible. |
 | Pimax headsets    | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
 | Somnium VR1       | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
+
+[1]: The Valve Index camera poses may be poorly calibrated from the factory. The options menu allows adjusting the distance between cameras for better depth-perception when using the custom projection modes.
+
+[2]: The SteamVR settings UI will misconfigure the original HTC Vive camera if the frame rate is not set the right way. To correctly set it, click the right end of the slider instead of dragging it. The USB drivers may need to be reset if the camera is incorrectly configured.
 
 ## USB Camera Support
 The layer supports using webcams or other USB cameras, either mounted on the HMD, mounted to another tracked device, or mounted to a fixed location in the room.

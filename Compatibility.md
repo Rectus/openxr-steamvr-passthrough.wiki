@@ -38,12 +38,13 @@ No known applications currently have official support for passthrough using Open
 
 ### Other
 
-|                      | Version | Default Behavior | Blend Modes | Alpha Submission | Depth Submission | Notes  |
-| -------------------: | :-----: | :---------------:| :---------: | :--------------: | :--------------: | ------ | 
-| Beat Saber           | 1.34.2  | ❌               | ⚠️          | ⚠️               | ❌               | App enables preferred blend mode, but submits incorrect alpha. | 
-| Blender              | 4.3.0   | ✅               | ❌          | ⚠️               | ❌               | Supports XR_FB_passthrough. Submits with incorrect alpha flag enabled. | 
-| Open Brush           |         | ❌               | ⚠️          | ⚠️               | ⚠️               | App enables preferred blend mode, but submits incorrect alpha. Partial depth submission with incorrect depth range. | 
-| Sushi Ben            |         | ✅               | ⚠️          | ❌               | ✅               | App enables preferred blend mode, and submits with alpha disabled flag. | 
+|                      | Version | Default Behavior | Blend Modes | Alpha Blending | Depth Blending | Notes  |
+| -------------------: | :-----: | :---------------:| :---------: | :------------: | :------------: | ------ | 
+| Beat Saber           | 1.34.2  | ❌               | ⚠️          | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
+| Blender              | 4.3.0   | ✅               | ❌          | ❌             | ❌              | Supports XR_FB_passthrough. Submits with incorrect alpha flag enabled. |
+| DeoVR                | 15.1    | ✅               | ❌          | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
+| Open Brush           |         | ❌               | ⚠️          | ⚠️             | ⚠️              | App enables preferred blend mode, but submits partially correct alpha. Partial depth submission with incorrect depth range. | 
+| Sushi Ben            |         | ✅               | ⚠️          | ❌             | ✅              | App enables preferred blend mode, and submits with alpha disabled flag. | 
 
 ## Game Engines
 

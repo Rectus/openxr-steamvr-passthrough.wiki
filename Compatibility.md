@@ -42,9 +42,13 @@ No known applications currently have official support for passthrough using Open
 | -------------------: | :-----: | :---------------:| :---------: | :------------: | :------------: | ------ | 
 | Beat Saber           | 1.34.2  | ❌               | ⚠️          | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
 | Blender              | 4.3.0   | ✅               | ❌          | ❌             | ❌              | Supports XR_FB_passthrough. Submits with incorrect alpha flag enabled. |
-| DeoVR                | 15.1    | ✅               | ❌          | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
+| DCS World            |         | ❌               | ⚠️          | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
+| DeoVR                | 15.1    | ✅               | ❌          | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set to On. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
+| Microsoft Flight Simulator 2020 |         | ✅    | ❌          | ❌             | ✅              | Depth blending only works when Render Scaling is set to 100%. Otherwise the depth and color buffer sizes are mismatched, which is not supported by the layer. | 
 | Open Brush           |         | ❌               | ⚠️          | ⚠️             | ⚠️              | App enables preferred blend mode, but submits partially correct alpha. Partial depth submission with incorrect depth range. | 
 | Sushi Ben            |         | ✅               | ⚠️          | ❌             | ✅              | App enables preferred blend mode, and submits with alpha disabled flag. | 
+| Vermillion           |         | ✅               | ✅          | ✅             | ❌              | App enables preferred blend mode, and submits correct alpha for displaying virtual environment. | 
+| Whirligig            | 5.58    | ✅               | ✅          | ⚠️             | ❌              | App enables preferred blend mode, and submits partially correct alpha. The built-in chroma key masking fails to output correct alpha. |
 
 ## Game Engines
 

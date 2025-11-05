@@ -68,7 +68,7 @@ No known applications currently have official support for passthrough using Open
 | Unity 6.2 - Unity OpenXR Meta Features | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | XR_FB_passthrough works. Depth flag not supported. | 
 | Unity 6.2 - [mikeskydev/unity-openxr-extensions](https://github.com/mikeskydev/unity-openxr-extensions)  | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | XR_FB_passthrough with depth flag supported. | 
 | Unity - Meta vendor plugins | ⚠️ | ❌ | ❌ | ❌ | ❔ | ❌ | Detects passsthrough support, but fails to initialize. | 
-| Unreal Engine 5 | ❔ | ✅ | ❔ | ✅ | ✅ | ✅  | Varjo extensions available from Varjo. Full support for blend modes and inverted alpha added in version 5.7. | 
+| Unreal Engine 5 | ✅ | ❔ | ❔ | ✅ | ✅ | ✅  | Varjo extensions available from Varjo. Full support for blend modes and inverted alpha added in version 5.7. | 
 
 ## OpenXR Extensions
 

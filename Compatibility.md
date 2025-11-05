@@ -40,27 +40,35 @@ A physical camera using the USB UVC profile is currently required. Manual calibr
 ### Official Support
 No known applications currently have official support for passthrough using OpenXR environment blend modes.
 
+### Working out-of-the-box
+
+|                      | Version | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
+| -------------------: | :-----: | :----: | :----: | :-----------: | :------------: | ------ | 
+| Blender              | 4.5.3   | ❌     | ✅      | ✅            | ❌             |        |
+
 ### Other
 
-|                      | Version | Auto-enables Passthrough | Blend Modes | Alpha Blending | Depth Blending | Notes  |
-| -------------------: | :-----: | :---------------:| :---------: | :------------: | :------------: | ------ | 
-| Beat Saber           | 1.34.2  | ⚠️               | ⚠️          | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
-| Blender              | 4.5.3   | ❌               | ❌          | ⚠️             | ❌              | Only supports XR_FB_passthrough. Submits with both alpha and unpremultipled flags disabled, layer interprets this wrong. |
-| DCS World            |         | ⚠️               | ⚠️          | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
-| DeoVR                | 15.1    | ❌               | ❌          | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set to On. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
-| Microsoft Flight Simulator 2020 |         | ❌    | ❌          | ❌             | ✅              | Depth blending only works when Render Scaling is set to 100%. Otherwise the depth and color buffer sizes are mismatched, which is not supported by the layer. | 
-| Open Brush           |         | ⚠️               | ⚠️          | ⚠️             | ⚠️              | App enables preferred blend mode, and submits partially correct alpha. Partial depth submission with incorrect depth range. | 
-| Sushi Ben            |         | ❌               | ⚠️          | ❌             | ✅              | App enables preferred blend mode, but submits with alpha disabled flag. | 
-| Vermillion           |         | ✅               | ✅          | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha for displaying passthrough behind virtual environment. | 
-| Whirligig            | 5.58    | ⚠️               | ✅          | ⚠️             | ❌              | App enables preferred blend mode. Submits partially correct alpha. The built-in chroma key masking fails to output correct alpha. |
+|                      | Version | Usable | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
+| -------------------: | :-----: | :------:| :---------: | :---------: | :------------: | :------------: | ------ | 
+| Beat Saber           | 1.34.2  | ⚠️ (Chroma) | ⚠️          | ❌            | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
+| DCS World            |         | ⚠️ (Chroma) | ⚠️          | ❌            | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
+| DeoVR                | 15.1    | ✅ (Alpha) | ❌          | ⚠️ (Fails)     | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set to On. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
+| Microsoft Flight Simulator 2020 |        | ✅ (Depth and/or Chroma) | ❌          | ❌            | ❌             | ✅              | Depth blending only works when Render Scaling is set to 100%. Otherwise the depth and color buffer sizes are mismatched, which is not supported by the layer. | 
+| Open Brush           |         | ⚠️ (Chroma, Partial alpha) | ⚠️          | ❌            | ⚠️             | ⚠️              | App enables preferred blend mode, and submits partially correct alpha. Partial depth submission with incorrect depth range. | 
+| Sushi Ben            |         | ✅ (Depth) | ⚠️          | ❌            | ❌             | ✅              | App enables preferred blend mode, but submits with alpha disabled flag. | 
+| Vermillion           |         | ✅ (Alpha) | ✅          | ❌            | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha for displaying passthrough behind virtual environment. | 
+| Whirligig            | 5.58    | ⚠️ (Chroma) | ✅          | ⚠️ (Fails)   | ⚠️             | ❌              | App enables preferred blend mode. Submits partially correct alpha. The built-in chroma key masking fails to output correct alpha. |
 
 ## Game Engines
 
-|                 | Blend Modes | Varjo Extensions | Depth Submission | Inverted Alpha | Notes  |
-| --------------: | :---------: | :--------------: | :--------------: | :------------: | ------ | 
-| Godot 4         | ✅          | ❌               | ✅                | ❌             |  | 
-| Unity 6         | ✅          | ❔               | ✅                | ❌             | Varjo extensions available from Varjo, support with the SteamVR runtime not tested. | 
-| Unreal Engine 5 | ✅          | ✅               | ✅                | ✅             | Varjo extensions available from Varjo. Full support for blend modes and inverted alpha added in version 5.7. | 
+|                 | Blend Modes | Facebook Passthrough | Android Camera State | Varjo Extensions | Depth Submission | Inverted Alpha | Notes  |
+| --------------: | :---------: | :------: | :-----: | :--------------: | :--------------: | :------------: | ------ | 
+| Godot 4         | ✅ | ❔ | ❔ | ❌ | ✅ | ❌ |  | 
+| Unity 6.2 | ✅ | ❌ | ❔ | ❔ | ✅ | ❌ | Varjo extensions available from Varjo, support with the SteamVR runtime not tested. | 
+| Unity 6.2 - Unity OpenXR Meta Features | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | XR_FB_passthrough works. Depth flag not supported. | 
+| Unity 6.2 - [mikeskydev/unity-openxr-extensions](https://github.com/mikeskydev/unity-openxr-extensions)  | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | XR_FB_passthrough with depth flag supported. | 
+| Unity - Meta vendor plugins | ⚠️ | ❌ | ❌ | ❌ | ❔ | ❌ | Detects passsthrough support, but fails to initialize. | 
+| Unreal Engine 5 | ❔ | ✅ | ❔ | ✅ | ✅ | ✅  | Varjo extensions available from Varjo. Full support for blend modes and inverted alpha added in version 5.7. | 
 
 ## OpenXR Extensions
 
@@ -69,9 +77,9 @@ No known applications currently have official support for passthrough using Open
 | XR_VARJO_environment_depth_estimation   | ✅      | |
 | XR_VARJO_composition_layer_depth_test   | ⚠️      | Only applied to first projection layer. |
 | XR_EXT_composition_layer_inverted_alpha | ⚠️      | Only applied to first projection layer. |
-| XR_ANDROID_passthrough_camera_state     | ❌      | |
+| XR_ANDROID_passthrough_camera_state     | ✅      | |
 | XR_FB_composition_layer_depth_test      | ❌      | |
-| XR_FB_passthrough                       | ❌      | |
+| XR_FB_passthrough                       | ⚠️      | Only supports underlays, reconstructed mode, depth testing, and color adjustments. |
 | XR_FB_passthrough_keyboard_hands        | ❌      | |
 | XR_HTC_passthrough                      | ❌      | |
 | XR_META_environment_depth               | ❌      | |

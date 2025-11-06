@@ -72,6 +72,16 @@ No known applications currently have official support for passthrough using Open
 
 ## OpenXR Extensions
 
+### Graphics APIs
+|                       | Support | Notes                |
+| --------------------: | :------:| -------------------- | 
+| XR_KHR_D3D11_enable   | ✅      | |
+| XR_KHR_D3D12_enable   | ✅      | |
+| XR_KHR_opengl_enable  | ✅      | Limited performance. |
+| XR_KHR_vulkan_enable  | ⚠️      | Disabled when using the regular renderer due to timeline semaphore extension availability not being guaranteed. Can be used with the limited legacy Vulkan renderer, but not recommended. |
+| XR_KHR_vulkan_enable2 | ✅      | Limited performance. |
+
+### Rendering
 |                                         | Support | Notes                |
 | --------------------------------------: | :------:| -------------------- | 
 | XR_VARJO_environment_depth_estimation   | ✅      | |

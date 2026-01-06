@@ -44,7 +44,7 @@ No known applications currently have official support for passthrough using Open
 
 |                      | Version | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
 | -------------------: | :-----: | :----: | :----: | :-----------: | :------------: | ------ | 
-| Blender              | 4.5.3   | ❌     | ✅      | ✅            | ❌             | Blender has frame timing issues when not meeting the frame rate. At very low frame rates it presents frames with incorrect poses, which affect the passthrough image as well. |
+| Blender              | 4.5.3   | ❌     | ✅      | ✅            | ❌             | App has frame timing issues when not meeting the frame rate. At very low frame rates it presents frames with incorrect poses, which affect the passthrough image as well. |
 
 ### Other
 

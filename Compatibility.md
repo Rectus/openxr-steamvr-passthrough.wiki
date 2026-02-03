@@ -4,23 +4,22 @@
 
 |                | Camera Access | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
 | -----------:   | :-----------: | :----: | :----------: | :-------: | :-------: | -------------------- | 
-| Valve Index    | ✅            | ✅     | ✅           | ✅<sup>[1](#footnote1)</sup>   | ✅<sup>[1](#footnote1)</sup>   | |
-| HTC Vive       | ✅<sup>[2](#footnote2)</sup>  | ❌     | ❔           | ❔        | ❔        | Untested, has SteamVR camera access. Driver only provides correct pose data in 60 Hz mode. |
+| Valve Index    | ✅            | ✅     | ✅           | ✅   | ✅   | The Valve Index camera poses may be poorly calibrated from the factory. |
+| HTC Vive       | ✅<sup>[1](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[1](#footnote2)</sup> |
 | HTC Vive Pro   | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. |
-| HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❌         | ❌        | 2D projection correctness not verified. SteamVR does not provide lens distortion parameters to enable custom modes. |
+| HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
 | Standalone HTC headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
-| Varjo headsets  | ❔           | ❌     | ❔           | ❔         | ❔        | Untested, unknown if SteamVR camera access is implemented. |
 | Windows Mixed Reality headsets (WMR runtime)  | ❌ | ❌  | ❌ | ❌  | ❌        | No official camera access. |
-| Windows Mixed Reality headsets (Oasis driver) | ❔ | ❌  | ❔ | ❔  | ❔        | Untested, unknown if SteamVR camera access is implemented. |
-| Oculus Rift S     | ❌         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
+| Windows Mixed Reality headsets (Oasis driver) | ⚠️ | ❌  | ❔ | ❔  | ❔        | Untested, SteamVR camera access only partially implemented. |
+| PlayStation VR2   | ⚠️         | ❌        | ❌           | ❌        | ❌      | No SteamVR camera access currently available. Camera access on PC possible. |
+| Oculus Rift S     | ❔         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
 | Meta Quest series | ❔         | ❌        | ❌           | ❌        | ❌      | Native partial camera access. Unknown if any streaming software forwards it. |
-| PlayStation VR2   | ❌         | ❌        | ❌           | ❌        | ❌      | No SteamVR camera access. Camera access on PC may be possible. |
+| Pico headsets     | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, possible native camera access. |
 | Pimax headsets    | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
 | Somnium VR1       | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
+| Varjo headsets  | ❔           | ❌     | ❔           | ❔         | ❔        | Untested, unknown if SteamVR camera access is implemented. |
 
-<a id="footnote1"></a>[1]: The Valve Index camera poses may be poorly calibrated from the factory. The options menu allows adjusting the distance between cameras for better depth-perception when using the custom projection modes.
-
-<a id="footnote2"></a>[2]: The SteamVR settings UI will misconfigure the original HTC Vive camera if the frame rate is not set the right way. To correctly set it, click the right end of the slider instead of dragging it. The USB drivers may need to be reset if the camera is incorrectly configured.
+<a id="footnote2"></a>[1]: The SteamVR settings UI will misconfigure the original HTC Vive camera if the frame rate is not set the right way. To correctly set it, click the right end of the slider instead of dragging it. The USB drivers may need to be reset if the camera is incorrectly configured.
 
 ## USB Camera Support
 The layer supports using webcams or other USB cameras, either mounted on the HMD, mounted to another tracked device, or mounted to a fixed location in the room.
@@ -57,7 +56,7 @@ No known applications currently have official support for passthrough using Open
 | Open Brush           |         | ⚠️ (Chroma, Partial alpha) | ⚠️          | ❌            | ⚠️             | ⚠️              | App enables preferred blend mode, and submits partially correct alpha. Partial depth submission with incorrect depth range. | 
 | Sushi Ben            |         | ✅ (Depth) | ⚠️          | ❌            | ❌             | ✅              | App enables preferred blend mode, but submits with alpha disabled flag. | 
 | Vermillion           |         | ✅ (Alpha) | ✅          | ❌            | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha for displaying passthrough behind virtual environment. | 
-| Whirligig            | 5.58    | ⚠️ (Chroma) | ✅          | ⚠️ (Fails)   | ⚠️             | ❌              | App enables preferred blend mode. Submits partially correct alpha. The built-in chroma key masking fails to output correct alpha. |
+| Whirligig            | 5.58    | ✅ (Chroma) | ⚠️          | ⚠️ (Fails)   | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha using he built-in chroma key masking feature. |
 
 ## Game Engines
 
@@ -67,7 +66,7 @@ No known applications currently have official support for passthrough using Open
 | Unity 6.2 | ✅ | ❌ | ❔ | ❔ | ✅ | ❌ | Varjo extensions available from Varjo, support with the SteamVR runtime not tested. | 
 | Unity 6.2 - Unity OpenXR Meta Features | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | XR_FB_passthrough works. Depth flag not supported. | 
 | Unity 6.2 - [mikeskydev/unity-openxr-extensions](https://github.com/mikeskydev/unity-openxr-extensions)  | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | XR_FB_passthrough with depth flag supported. | 
-| Unity - Meta vendor plugins | ⚠️ | ❌ | ❌ | ❌ | ❔ | ❌ | Detects passsthrough support, but fails to initialize. | 
+| Unity - Meta vendor plugins | ⚠️ | ❌ | ❌ | ❌ | ❔ | ❌ | Detects passthrough support, but fails to initialize. | 
 | Unreal Engine 5 | ✅ | ❔ | ❔ | ✅ | ✅ | ✅  | Varjo extensions available from Varjo. Full support for blend modes and inverted alpha added in version 5.7. | 
 
 ## OpenXR Extensions

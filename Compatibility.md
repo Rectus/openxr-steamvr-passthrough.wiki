@@ -56,7 +56,7 @@ No known applications currently have official support for passthrough using Open
 | Open Brush           |         | ⚠️ (Chroma, Partial alpha) | ⚠️          | ❌            | ⚠️             | ⚠️              | App enables preferred blend mode, and submits partially correct alpha. Partial depth submission with incorrect depth range. | 
 | Sushi Ben            |         | ✅ (Depth) | ⚠️          | ❌            | ❌             | ✅              | App enables preferred blend mode, but submits with alpha disabled flag. | 
 | Vermillion           |         | ✅ (Alpha) | ✅          | ❌            | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha for displaying passthrough behind virtual environment. | 
-| Whirligig            | 5.58    | ✅ (Chroma) | ⚠️          | ⚠️ (Fails)   | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha using he built-in chroma key masking feature. |
+| Whirligig            | 5.58    | ✅ (Alpha) | ⚠️          | ⚠️ (Fails)   | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha using he built-in chroma key masking feature. |
 
 ## Game Engines
 

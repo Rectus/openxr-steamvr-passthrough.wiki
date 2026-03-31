@@ -10,7 +10,7 @@
 | HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
 | Standalone HTC headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
 | Windows Mixed Reality headsets (WMR runtime)  | ❌ | ❌  | ❌ | ❌  | ❌        | No official camera access. |
-| Windows Mixed Reality headsets (Oasis driver) | ⚠️ | ❌  | ❔ | ❔  | ❔        | Untested, SteamVR camera access only partially implemented. |
+| Windows Mixed Reality headsets (Oasis driver) | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis preview version. Correct projection may vary between headset models.  |
 | PlayStation VR2   | ⚠️         | ❌        | ❌           | ❌        | ❌      | No SteamVR camera access currently available. Camera access on PC possible. |
 | Oculus Rift S     | ❔         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
 | Meta Quest series | ❔         | ❌        | ❌           | ❌        | ❌      | Native partial camera access. Unknown if any streaming software forwards it. |

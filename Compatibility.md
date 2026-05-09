@@ -36,14 +36,12 @@ A physical camera using the USB UVC profile is currently required. Manual calibr
 
 ## Applications
 
-### Official Support
-No known applications currently have official support for passthrough using OpenXR environment blend modes.
-
-### Working out-of-the-box
+### Official Passthrough/Mixed Reality Support
 
 |                      | Version | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
 | -------------------: | :-----: | :----: | :----: | :-----------: | :------------: | ------ | 
 | Blender              | 4.5.3   | ❌     | ✅      | ✅            | ❌             | App has frame timing issues when not meeting the frame rate. At very low frame rates it presents frames with incorrect poses, which affect the passthrough image as well. |
+| X-Plane 12           | 12.4.3 (beta)   | ✅     | ❌      | ✅            | ❌             | Requires 12.4.3 Early Preview version. Feature accessible from in-game motion controller menu. |
 
 ### Other
 

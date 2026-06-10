@@ -4,11 +4,11 @@
 
 |                | Camera Access | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
 | -----------:   | :-----------: | :----: | :----------: | :-------: | :-------: | -------------------- | 
-| Valve Index    | ✅            | ✅     | ✅           | ✅   | ✅   | The Valve Index camera poses may be poorly calibrated from the factory. |
-| HTC Vive       | ✅<sup>[1](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[1](#footnote2)</sup> |
+| Valve Index    | ✅            | ✅     | ✅           | ✅   | ✅   | Camera poses may be poorly calibrated from the factory.<sup>[1](#footnote1)</sup> |
+| HTC Vive       | ✅<sup>[1](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[2](#footnote2)</sup> |
 | HTC Vive Pro   | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. |
 | HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
-| Standalone HTC headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
+| Standalone HTC Vive headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
 | Windows Mixed Reality headsets (WMR runtime)  | ❌ | ❌  | ❌ | ❌  | ❌        | No official camera access. |
 | Windows Mixed Reality headsets (Oasis driver) | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis preview version. Correct projection may vary between headset models.  |
 | PlayStation VR2   | ⚠️         | ❌        | ❌           | ❌        | ❌      | No SteamVR camera access currently available. Camera access on PC possible. |
@@ -19,7 +19,12 @@
 | Somnium VR1       | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
 | Varjo headsets  | ❔           | ❌     | ❔           | ❔         | ❔        | Untested, unknown if SteamVR camera access is implemented. |
 
-<a id="footnote2"></a>[1]: The SteamVR settings UI will misconfigure the original HTC Vive camera if the frame rate is not set the right way. To correctly set it, click the right end of the slider instead of dragging it. The USB drivers may need to be reset if the camera is incorrectly configured.
+
+<a id="footnote1"></a>[1]: The Valve Index cameras may be inaccurately calibrated from the factory. The cameras can be recalibrated manually, either by adjusting the values in the menu, or using the included calibration utility. 
+
+In order to calibrate the cameras from the menu, navigate to the camera tab. Press the "Copy SteamVR Camera Parameters to Custom Calibration" button. Then, adjust the yaw axis (second column) of the Camera Rotation for both cameras inward by decrementing the value by 0.5 degrees. For example, change the camera 0 rotation from 4.560 to 4.160, and the camera 1 rotation from -4.124 to -3.624. Press the "Apply Camera Parameters" button, and look at the floor. The passthrough view should match up with the SteamVR chaperone. If the floor is further way than the chaperone lower edge, adjust the rotation further inward. 
+
+<a id="footnote2"></a>[2]: The SteamVR settings UI will misconfigure the original HTC Vive camera if the frame rate is not set the right way. To correctly set it, click the right end of the slider instead of dragging it. The USB drivers may need to be reset if the camera is incorrectly configured.
 
 ## USB Camera Support
 The layer supports using webcams or other USB cameras, either mounted on the HMD, mounted to another tracked device, or mounted to a fixed location in the room.
@@ -28,8 +33,8 @@ A physical camera using the USB UVC profile is currently required. Manual calibr
 ### Camera Types
 |                         | Support | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
 | ----------------------: | :-----: | :----: | :----------: | :-------: | :-------: | -------------------- | 
-| Mono Color Camera       | ✅      | ✅     | ✅           | ✅         | ❌        | |
-| Mono Color-Depth Camera | ⚠️      | ❌     | ✅           | ✅         | ❌        | Depth frames are not supported. |
+| Single Color Camera       | ✅      | ✅     | ✅           | ✅         | ❌        | |
+| Single Color-Depth Camera | ⚠️      | ❌     | ✅           | ✅         | ❌        | Depth frames are not supported. |
 | Stereo Color Camera     | ✅      | ❌     | ✅           | ✅         | ✅        | Requires a camera that composites the stereo frame into a single image, either side-by-side, or above-and-below. |
 
 # Software

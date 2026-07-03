@@ -10,7 +10,7 @@
 | HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
 | Standalone HTC Vive headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
 | Windows Mixed Reality headsets (WMR runtime)  | ❌ | ❌  | ❌ | ❌  | ❌        | No official camera access. |
-| Windows Mixed Reality headsets (Oasis driver) | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis preview version. Correct projection may vary between headset models.  |
+| Windows Mixed Reality headsets (Oasis driver) | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis 1.0.3. Correct projection not verified, may vary between headset models.  |
 | PlayStation VR2   | ⚠️         | ❌        | ❌           | ❌        | ❌      | No SteamVR camera access currently available. Camera access on PC possible. |
 | Oculus Rift S     | ❔         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
 | Meta Quest series | ❔         | ❌        | ❌           | ❌        | ❌      | Native partial camera access. Unknown if any streaming software forwards it. |
@@ -53,8 +53,8 @@ Applications with passthrough support that use the the Meta Unity plugins or oth
 
 |                      | Version | Usable | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
 | -------------------: | :-----: | :------:| :---------: | :---------: | :------------: | :------------: | ------ | 
-| DeoVR                | 15.3    | ✅ (Alpha) | ❌          | ⚠️ (Fails)     | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set to On. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
-| Whirligig            | 5.72    | ✅ (Alpha) | ⚠️          | ⚠️ (Fails)   | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha using he built-in chroma key masking feature. |
+| DeoVR                | 15.3    | ✅ (Alpha blend) | ❌          | ⚠️ (Fails)     | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set to On. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
+| Whirligig            | 5.72    | ✅ (Alpha blend) | ⚠️          | ⚠️ (Fails)   | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha using the built-in chroma key masking feature. |
 
 ### Other
 Applications without passthrough support. Some of these may still be usable with specific settings.
@@ -64,9 +64,9 @@ Applications without passthrough support. Some of these may still be usable with
 | Beat Saber           | 1.34.2  | ⚠️ (Chroma) | ⚠️          | ❌            | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
 | DCS World            |         | ⚠️ (Chroma) | ⚠️          | ❌            | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
 | Microsoft Flight Simulator 2020 |        | ✅ (Depth and/or Chroma) | ❌          | ❌            | ❌             | ✅              | Depth blending only works when Render Scaling is set to 100%. Otherwise the depth and color buffer sizes are mismatched, which is not supported by the layer. | 
-| Open Brush           |         | ⚠️ (Chroma, Partial alpha) | ⚠️          | ❌            | ⚠️             | ⚠️              | App enables preferred blend mode, and submits partially correct alpha. Partial depth submission with incorrect depth range. | 
+| Open Brush           |         | ⚠️ (Chroma, partial alpha blend) | ⚠️          | ❌            | ⚠️             | ⚠️              | App enables preferred blend mode, and submits partially correct alpha. Partial depth submission with incorrect depth range. | 
 | Sushi Ben            |         | ✅ (Depth) | ⚠️          | ❌            | ❌             | ✅              | App enables preferred blend mode, but submits with alpha disabled flag. | 
-| Vermillion           |         | ✅ (Alpha) | ✅          | ❌            | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha for displaying passthrough behind virtual environment. | 
+| Vermillion           |         | ⚠️ (Alpha blend) | ✅          | ❌            | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha for displaying passthrough behind virtual environment. | 
 
 
 ## Game Engines
@@ -88,7 +88,7 @@ Applications without passthrough support. Some of these may still be usable with
 | XR_KHR_D3D11_enable   | ✅      | |
 | XR_KHR_D3D12_enable   | ✅      | |
 | XR_KHR_opengl_enable  | ✅      | Limited performance. |
-| XR_KHR_vulkan_enable  | ⚠️      | Disabled when using the regular renderer due to timeline semaphore extension availability not being guaranteed. Can be used with the limited legacy Vulkan renderer, but not recommended. |
+| XR_KHR_vulkan_enable  | ✅      | Works, but may in theory fail due to timeline semaphore extension availability not being guaranteed. |
 | XR_KHR_vulkan_enable2 | ✅      | Limited performance. |
 
 ### Rendering

@@ -46,7 +46,7 @@ A physical camera using the USB UVC profile is currently required. Manual calibr
 |                      | Version | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
 | -------------------: | :-----: | :----: | :----: | :-----------: | :------------: | ------ | 
 | Blender              | 4.5.3   | ❌     | ✅      | ✅            | ❌             | Using the built-in VR Scene Inspection add-on. App has frame timing issues when not meeting the frame rate. At very low frame rates it presents frames with incorrect poses, which affect the passthrough image as well. |
-| X-Plane 12           | 12.4.3 (beta)   | ✅     | ❌      | ✅            | ❌             | Requires 12.4.3 Early Preview version. Feature accessible from in-game motion controller menu. |
+| X-Plane 12           | 12.4.3 (beta)   | ✅     | ❌      | ✅            | ✅ (Unofficial)             | Requires 12.4.3 Early Preview version. Feature accessible from in-game motion controller menu. Unofficial depth blending can be set with the layer overrides. |
 
 ### Vendor Locked
 Applications with passthrough support that use the the Meta Unity plugins or other vendor locked solutions. These may require specific settings to use.

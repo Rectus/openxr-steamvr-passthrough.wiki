@@ -10,12 +10,14 @@
 | HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
 | Standalone HTC Vive headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
 | Windows Mixed Reality headsets (WMR runtime)  | ❌ | ❌  | ❌ | ❌  | ❌        | No official camera access. |
-| Windows Mixed Reality headsets (Oasis driver) | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis 1.0.3. Correct projection not verified, may vary between headset models.  |
-| PlayStation VR2   | ⚠️         | ❌        | ❌           | ❌        | ❌      | No SteamVR camera access currently available. Camera access on PC possible. |
+| Windows Mixed Reality headsets ([Oasis driver](https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/wiki)) | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis 1.0.3. Correct projection not verified, may vary between headset models.  |
+| PlayStation VR2 (Sony driver)  | ❌         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
+| PlayStation VR2 ([PSVR2 Toolkit addon](https://github.com/BnuuySolutions/PSVR2Toolkit))   | ✅         | ❌        | ❔           | ❔        | ❔      | Room View support requires PSVR2 Toolkit version 1.0.0 experimental. |
 | Oculus Rift S     | ❔         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
 | Meta Quest series | ❔         | ❌        | ❌           | ❌        | ❌      | Native partial camera access. Unknown if any streaming software forwards it. |
 | Pico headsets     | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, possible native camera access. |
-| Pimax headsets    | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
+| Pimax headsets (Pimax runtime) | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, SteamVR camera access unknown. |
+| Pimax headsets ([sboys3 CustomHeadsetOpenVR driver](https://github.com/sboys3/CustomHeadsetOpenVR))   | ⚠️         | ❌        | ❔           | ❔        | ❔      | Untested, SteamVR camera access in development. |
 | Somnium VR1       | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
 | Varjo headsets  | ❔           | ❌     | ❔           | ❔         | ❔        | Untested, unknown if SteamVR camera access is implemented. |
 

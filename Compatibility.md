@@ -4,16 +4,16 @@
 
 |                | Camera Hardware | Camera Access | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
 | -----------:   | :-----------: | :-----------: | :----: | :----------: | :-------: | :-------: | -------------------- | 
-| Valve Index    | Color Stereo 960 x 960 | ✅            | ✅     | ✅           | ✅   | ✅   | Camera poses may be poorly calibrated from the factory.<sup>[1](#footnote1)</sup> |
-| Steam Frame    | B&W Stereo 1280 x 1024 | ❔            | ❌     | ❔           | ❔   | ❔   | Unreleased |
-| HTC Vive       | Color Single 612 x 460 | ✅<sup>[2](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[2](#footnote2)</sup> |
-| HTC Vive Pro   | Color Stereo 612 x 460 | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. |
-| HTC Vive Pro 2 | Color Stereo 612 x 460 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
+| Valve Index    | Color Stereo 960x960 | ✅            | ✅     | ✅           | ✅   | ✅   | Camera poses may be poorly calibrated from the factory.<sup>[1](#footnote1)</sup> |
+| Steam Frame    | B&W Stereo 1280x1024 | ❔            | ❌     | ❔           | ❔   | ❔   | Unreleased |
+| HTC Vive       | Color Single 612x460 | ✅<sup>[2](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[2](#footnote2)</sup> |
+| HTC Vive Pro   | Color Stereo 612x460 | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. |
+| HTC Vive Pro 2 | Color Stereo 612x460 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
 | Standalone HTC Vive headsets |               | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
 | Windows Mixed Reality headsets (WMR runtime)  | B&W Stereo | ❌ | ❌  | ❌ | ❌  | ❌        | No official camera access. |
 | Windows Mixed Reality headsets ([Oasis driver](https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/wiki)) | B&W Stereo | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis 1.0.3. Correct projection not verified, may vary between headset models.  |
-| PlayStation VR2 (Sony driver)  | B&W Stereo 1016 x 1016 | ❌         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
-| PlayStation VR2 ([PSVR2 Toolkit addon](https://github.com/BnuuySolutions/PSVR2Toolkit))   | B&W Stereo 1016 x 1016 | ✅         | ❌        | ❔           | ❔        | ❔      | Untested, Room View support requires PSVR2 Toolkit version 1.0.0 experimental. |
+| PlayStation VR2 (Sony driver)  | B&W Stereo 1016x1016 | ❌         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
+| PlayStation VR2 ([PSVR2 Toolkit addon](https://github.com/BnuuySolutions/PSVR2Toolkit))   | B&W Stereo 1016x1016 | ✅         | ❌        | ❔           | ❔        | ❔      | Untested, Room View support requires PSVR2 Toolkit version 1.0.0 experimental. |
 | Oculus Rift S     | B&W Stereo | ❔         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
 | Meta Quest series |               | ❔         | ❌        | ❌           | ❌        | ❌      | Native partial camera access. Unknown if any streaming software forwards it. |
 | Pico headsets     |               | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, possible native camera access. |

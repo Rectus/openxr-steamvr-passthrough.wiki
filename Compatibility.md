@@ -5,19 +5,19 @@
 |                | Camera Access | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
 | -----------:   | :-----------: | :----: | :----------: | :-------: | :-------: | -------------------- | 
 | Valve Index    | ✅            | ✅     | ✅           | ✅   | ✅   | Camera poses may be poorly calibrated from the factory.<sup>[1](#footnote1)</sup> |
-| HTC Vive       | ✅<sup>[1](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[2](#footnote2)</sup> |
+| HTC Vive       | ✅<sup>[2](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[2](#footnote2)</sup> |
 | HTC Vive Pro   | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. |
 | HTC Vive Pro 2 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |
 | Standalone HTC Vive headsets | ❌   | ❌     | ❌           | ❌         | ❌        | No non-enterprise camera access. |
 | Windows Mixed Reality headsets (WMR runtime)  | ❌ | ❌  | ❌ | ❌  | ❌        | No official camera access. |
 | Windows Mixed Reality headsets ([Oasis driver](https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/wiki)) | ✅ | ⚠️  | ✅ | ❔  | ❔        | Room view supported by Oasis 1.0.3. Correct projection not verified, may vary between headset models.  |
 | PlayStation VR2 (Sony driver)  | ❌         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
-| PlayStation VR2 ([PSVR2 Toolkit addon](https://github.com/BnuuySolutions/PSVR2Toolkit))   | ✅         | ❌        | ❔           | ❔        | ❔      | Room View support requires PSVR2 Toolkit version 1.0.0 experimental. |
+| PlayStation VR2 ([PSVR2 Toolkit addon](https://github.com/BnuuySolutions/PSVR2Toolkit))   | ✅         | ❌        | ❔           | ❔        | ❔      | Untested, Room View support requires PSVR2 Toolkit version 1.0.0 experimental. |
 | Oculus Rift S     | ❔         | ❌        | ❌           | ❌        | ❌      | No official camera access. |
 | Meta Quest series | ❔         | ❌        | ❌           | ❌        | ❌      | Native partial camera access. Unknown if any streaming software forwards it. |
 | Pico headsets     | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, possible native camera access. |
 | Pimax headsets (Pimax runtime) | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, SteamVR camera access unknown. |
-| Pimax headsets ([sboys3 CustomHeadsetOpenVR driver](https://github.com/sboys3/CustomHeadsetOpenVR))   | ⚠️         | ❌        | ❔           | ❔        | ❔      | Untested, SteamVR camera access in development. |
+| Pimax headsets ([sboys3 CustomHeadsetOpenVR driver](https://github.com/sboys3/CustomHeadsetOpenVR))   | ✅         | ❌        | ❔           | ❔        | ❔      | Untested, Room view requires driver version 1.3.0 beta.2. Supported headset models unknown. |
 | Somnium VR1       | ❔         | ❌        | ❔           | ❔        | ❔      | Untested, camera access unknown. |
 | Varjo headsets  | ❔           | ❌     | ❔           | ❔         | ❔        | Untested, unknown if SteamVR camera access is implemented. |
 

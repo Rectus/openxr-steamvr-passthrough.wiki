@@ -5,7 +5,8 @@
 |                | Camera Hardware | Camera Access | Tested | 2D Room View | 2D Custom | 3D Stereo | Notes                |
 | -----------:   | :-----------: | :-----------: | :----: | :----------: | :-------: | :-------: | -------------------- | 
 | Valve Index    | Color Stereo 960x960 | ✅            | ✅     | ✅           | ✅   | ✅   | Camera poses may be poorly calibrated from the factory.<sup>[1](#footnote1)</sup> |
-| Steam Frame    | B&W Stereo 1280x1024 | ❔            | ❌     | ❔           | ❔   | ❔   | Unreleased |
+| Steam Frame (Built-in) | B&W Stereo 1280x1024 | ❔ | ❌ | ❌ | ❌ | ❌ | Camera access unknown. Not forwarded when streaming. |
+| Steam Frame (Arcturus Vision) | Color Stereo 6560x4928 | ❔ | ❌  | ❌ | ❌ | ❌ | Camera access unknown. Not forwarded when streaming. |
 | HTC Vive       | Color Single 612x460 | ✅<sup>[2](#footnote2)</sup>  | ✅     | ✅           | ✅        | ❌        | Driver only provides correct pose data in 60 Hz mode.<sup>[2](#footnote2)</sup> |
 | HTC Vive Pro   | Color Stereo 612x460 | ✅            | ❌     | ❔           | ❔         | ❔        | Untested, has SteamVR camera access. |
 | HTC Vive Pro 2 | Color Stereo 612x460 | ✅            | ⚠️     | ⚠️           | ❔         | ❔        | Projection correctness not verified. SteamVR does not provide lens distortion parameters to correctly use custom modes. |

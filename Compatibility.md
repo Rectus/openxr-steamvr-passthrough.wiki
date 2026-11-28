@@ -52,6 +52,8 @@ A physical camera using the USB UVC profile is currently required. Manual calibr
 |                      | Version | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
 | -------------------: | :-----: | :----: | :----: | :-----------: | :------------: | ------ | 
 | Blender              | 4.5.3   | ❌     | ✅      | ✅            | ❌             | Using the built-in VR Scene Inspection add-on. App has frame timing issues when not meeting the frame rate. At very low frame rates it presents frames with incorrect poses, which affect the passthrough image as well. |
+| Open Brush           | 2.32.62 (beta)  | ✅     |  ✅     | ✅             | ⚠️              | Alpha blending supported using Passthrough environment setting. Prefers Facebook extension. Flipped depth submission with incorrect depth range. | 
+| Whirligig            | 5.81061 | ✅     | ❔  | ✅          | ❌      | Alpha blending supported using the built-in chroma key masking feature. Incorrect alpha premultiplication flag set, resulting in double multiplication. |
 | X-Plane 12           | 12.4.3 (beta)   | ✅     | ❌      | ✅            | ✅ (Unofficial)             | Requires 12.4.3 Early Preview version. Feature accessible from in-game motion controller menu. Unofficial depth blending can be set with the layer overrides. |
 
 ### Vendor Locked
@@ -60,7 +62,7 @@ Applications with passthrough support that use the the Meta Unity plugins or oth
 |                      | Version | Usable | Blend Modes | Facebook Passthrough | Alpha Blending | Depth Blending | Notes  |
 | -------------------: | :-----: | :------:| :---------: | :---------: | :------------: | :------------: | ------ | 
 | DeoVR                | 15.3    | ✅ (Alpha blend) | ❌          | ⚠️ (Fails)     | ✅             | ❌              | Requires SteamVR Meta Plugin Compatibility set to On. Correct display of both alpha packed and chroma keyed videos. Incorrect depth submission. | 
-| Whirligig            | 5.72    | ✅ (Alpha blend) | ⚠️          | ⚠️ (Fails)   | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha using the built-in chroma key masking feature. |
+
 
 ### Other
 Applications without passthrough support. Some of these may still be usable with specific settings.
@@ -70,7 +72,6 @@ Applications without passthrough support. Some of these may still be usable with
 | Beat Saber           | 1.34.2  | ⚠️ (Chroma) | ⚠️          | ❌            | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
 | DCS World            |         | ⚠️ (Chroma) | ⚠️          | ❌            | ❌             | ❌              | App enables preferred blend mode, but submits incorrect alpha. | 
 | Microsoft Flight Simulator 2020 |        | ✅ (Depth and/or Chroma) | ❌          | ❌            | ❌             | ✅              | Depth blending only works when Render Scaling is set to 100%. Otherwise the depth and color buffer sizes are mismatched, which is not supported by the layer. | 
-| Open Brush           |         | ⚠️ (Chroma, partial alpha blend) | ⚠️          | ❌            | ⚠️             | ⚠️              | App enables preferred blend mode, and submits partially correct alpha. Partial depth submission with incorrect depth range. | 
 | Sushi Ben            |         | ✅ (Depth) | ⚠️          | ❌            | ❌             | ✅              | App enables preferred blend mode, but submits with alpha disabled flag. | 
 | Vermillion           |         | ⚠️ (Alpha blend) | ✅          | ❌            | ✅             | ❌              | App enables preferred blend mode. Submits correct alpha for displaying passthrough behind virtual environment. | 
 
